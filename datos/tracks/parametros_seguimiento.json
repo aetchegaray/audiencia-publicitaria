@@ -1,0 +1,14 @@
+{
+  "modelo": "yolo26s.pt",
+  "imgsz": 1280,
+  "conf": 0.1,
+  "tracker": "tracker_type: bytetrack\ntrack_high_thresh: 0.25\ntrack_low_thresh: 0.1\nnew_track_thresh: 0.25\ntrack_buffer: 150\nmatch_thresh: 0.8\nfuse_score: True\n",
+  "clases": {
+    "0": "persona",
+    "1": "bicicleta",
+    "2": "auto",
+    "3": "moto",
+    "5": "bus",
+    "7": "camion"
+  }
+}
